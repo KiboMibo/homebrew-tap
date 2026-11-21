@@ -2,9 +2,9 @@
 class Shitty < Formula
   desc "Fastest terminal emulator on Earth (KiboMibo fork: glass, sidebar, panes)"
   homepage "https://github.com/KiboMibo/shitty"
-  url "https://github.com/KiboMibo/shitty/releases/download/20/st-darwin-arm64.tar.gz"
-  version "20"
-  sha256 "b9f76b5b817c5d21ca296756968de0233d837ccd73d458163b76de064dd3e8bb"
+  url "https://github.com/KiboMibo/shitty/releases/download/21/st-darwin-arm64.tar.gz"
+  version "21"
+  sha256 "cc6a879ef4c49b34151ee551590a573427a65cf35362324c60973a9ac0a3bea0"
   license any_of: ["MIT", "GPL-3.0-or-later"]
 
   depends_on arch: :arm64

@@ -2,9 +2,9 @@
 class Pretty < Formula
   desc "Fastest terminal emulator on Earth, the neutral brand (KiboMibo fork)"
   homepage "https://github.com/KiboMibo/shitty"
-  url "https://github.com/KiboMibo/shitty/releases/download/20/pt-darwin-arm64.tar.gz"
-  version "20"
-  sha256 "2c12a1f8c8c74b42c375cd933c570414300760dc2629aaa96e1b5fcf184585cc"
+  url "https://github.com/KiboMibo/shitty/releases/download/21/pt-darwin-arm64.tar.gz"
+  version "21"
+  sha256 "253024fcde3ec8c687ada4e9f153b75ea252ec6b8d94ef2a547152383f101332"
   license any_of: ["MIT", "GPL-3.0-or-later"]
 
   depends_on arch: :arm64
