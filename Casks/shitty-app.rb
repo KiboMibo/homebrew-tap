@@ -1,7 +1,7 @@
 # Shitty.app from the KiboMibo/shitty fork; bump version/sha256 per release.
 cask "shitty-app" do
-  version "21"
-  sha256 "7186b0c5f8f89e8233a38fac224b02d2590616a20da44aa49ce668c372a7cffe"
+  version "22"
+  sha256 "a4ef19af108193b5c85e62ef5a02d8756723a69b6ff5852dd814d90cdba0bce3"
 
   url "https://github.com/KiboMibo/shitty/releases/download/#{version}/Shitty.app.zip"
   name "Shitty"
