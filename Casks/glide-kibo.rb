@@ -2,9 +2,9 @@
 cask "glide-kibo" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.2.16-kibo.1"
-  sha256 arm:   "d060e70531a4d66af141a40a71e7ef211472c6cfdf08bd0498ee6a5e4a892aab",
-         intel: "086bd65f2b201790835e700f80375d7d11eab49eaf51df7a9c6639a95a38d2f5"
+  version "0.2.19-kibo.1"
+  sha256 arm:   "2016b23a2a83a6364b14182a7d6350d5c9381408123089a4b63d211f3c0b3239",
+         intel: "a6a961f07c5b42a59c2a1362f44d2bdf9a0cb79bb38af1e45ca30240e98a9215"
 
   url "https://github.com/KiboMibo/glide/releases/download/v#{version}/Glide_#{version}_#{arch}.app.zip"
   name "Glide"
